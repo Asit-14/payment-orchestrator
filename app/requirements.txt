@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+email-validator
+
+sqlalchemy
+asyncpg
+psycopg2-binary
+ 
